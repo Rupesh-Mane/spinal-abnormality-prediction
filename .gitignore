@@ -1,6 +1,9 @@
 # Ignore dataset files
 data/
 
+# Trained Models
+models/
+
 # Virtual environment
 spinalenv/
 .venv/
